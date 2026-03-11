@@ -1,0 +1,1 @@
+ C:\\Users\\kohen\\OneDrive\\Desktop\\פרויקטים\\compie\\frontend\\build\\e8b9c72455c804258cfbd8920c07827d\\dart_build_result.json: 
